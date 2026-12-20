@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.mohitrana2105coder.pehchaan",
+    "sha256_cert_fingerprints": ["0A:E3:F9:4B:DD:A0:63:78:2B:9F:01:F6:32:14:FA:68:23:84:E1:86:C4:DC:D6:C2:82:3D:86:D2:EA:CD:E2:3B"]
+  }
+}]
