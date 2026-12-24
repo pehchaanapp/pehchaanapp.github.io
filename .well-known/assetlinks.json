@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.mohitrana2105coder.pehchaan",
-    "sha256_cert_fingerprints": ["0A:E3:F9:4B:DD:A0:63:78:2B:9F:01:F6:32:14:FA:68:23:84:E1:86:C4:DC:D6:C2:82:3D:86:D2:EA:CD:E2:3B"]
+    "sha256_cert_fingerprints": [
+      "F3:16:98:C3:ED:4F:3F:22:F1:D9:D2:AF:4B:E7:FB:D6:E7:C2:6C:B2:8A:90:02:B1:80:B3:A9:8D:E0:45:92:05",
+      "0A:E3:F9:4B:DD:A0:63:78:2B:9F:01:F6:32:14:FA:68:23:84:E1:86:C4:DC:D6:C2:82:3D:86:D2:EA:CD:E2:3B"
+    ]
   }
 }]
